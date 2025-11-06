@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Galería - Portafolio</title>
+    <link rel="stylesheet" href="galeria.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="gallery-header">
+        <div class="container">
+            <h1>Mi Portafolio Fotográfico</h1>
+            <p>Una colección de mis mejores trabajos y proyectos</p>
+            <nav>
+                <a href="index.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Volver al Inicio
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="filters">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="nature">Naturaleza</button>
+                <button class="filter-btn" data-filter="urban">Urbano</button>
+                <button class="filter-btn" data-filter="portrait">Retratos</button>
+                <button class="filter-btn" data-filter="wedding">Bodas</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2FzY2FkYSUyMGRlJTIwYWd1YXxlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000" alt="Cascada" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Cascada Natural</h3>
+                            <p>Fotografía de paisaje natural</p>
+                            <button class="view-btn" data-image="images/gallery/falls2.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="urban">
+                    <img src="https://ucal.edu.pe/blog/wp-content/uploads/2022/05/uca-banner-urbanismo.jpg-1024x341.webp" alt="París" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Ciudad de París</h3>
+                            <p>Arquitectura urbana</p>
+                            <button class="view-btn" data-image="images/gallery/paris.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="wedding">
+                    <img src="https://www.dzoom.org.es/wp-content/uploads/2015/07/consejos-fotos-eventos-bodas-celebraciones-portada-810x540.jpg" alt="Boda" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Ceremonia de Boda</h3>
+                            <p>Fotografía de eventos</p>
+                            <button class="view-btn" data-image="images/gallery/wedding.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://thumbs.dreamstime.com/b/amanecer-en-las-monta%C3%B1as-colorido-paisaje-natural-con-puesta-de-sol-o-atmosf%C3%A9rico-siluetas-%C3%A1rboles-el-fondo-del-cielo-naranja-232307160.jpg" alt="Niebla" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Bosque con Niebla</h3>
+                            <p>Paisaje atmosférico</p>
+                            <button class="view-btn" data-image="images/gallery/mist.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="portrait">
+                    <img src="https://media.istockphoto.com/id/1718274155/es/vector/retrato-de-la-mona-lisa-pintado-por-leonardo-da-vinci.jpg?s=612x612&w=0&k=20&c=X-6kD4T8jwl82xjET3AkIVpKOAgWP7-wRV26b9LlDf0=" alt="Retrato" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Retrato Artístico</h3>
+                            <p>Fotografía de estudio</p>
+                            <button class="view-btn" data-image="images/gallery/mature.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nature">
+                    <img src="data:image/jpeg;base64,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" alt="Submarino" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Mundo Submarino</h3>
+                            <p>Fotografía acuática</p>
+                            <button class="view-btn" data-image="images/gallery/underwater.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="urban">
+                    <img src="https://images.adsttc.com/media/images/6434/d1a5/0769/0f1c/7d98/b26d/large_jpg/conoce-los-ganadores-para-el-parque-publico-costa-urbana-en-buenos-aires_2.jpg?1681183164 alt="Océano" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Costa Urbana</h3>
+                            <p>Paisaje costero</p>
+                            <button class="view-btn" data-image="images/gallery/ocean.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://images.unsplash.com/photo-1619994948937-ef1e758d46ca?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8bW9udGElQzMlQjFhJTIweSUyMGNpZWxvfGVufDB8fDB8fHww&fm=jpg&q=60&w=3000" alt="Montañas" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Montañas y Cielo</h3>
+                            <p>Paisaje montañoso</p>
+                            <button class="view-btn" data-image="images/gallery/mountainskies.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://uvn-brightspot.s3.amazonaws.com/assets/vixes/imj/nuestrorumbo/L/Las-10-formaciones-rocosas-mas-sorprendentes-del-mundo-3.jpg" alt="Rocas" loading="lazy">
+                    <div class="overlay">
+                        <div class="overlay-content">
+                            <h3>Formaciones Rocosas</h3>
+                            <p>Detalles naturales</p>
+                            <button class="view-btn" data-image="images/gallery/rocks.jpg">
+                                <i class="fas fa-expand"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <img src="" alt="" id="modalImage">
+            <div class="modal-nav">
+                <button class="nav-btn prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="nav-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="gallery-footer">
+        <div class="container">
+            <p>&copy; 2024 Mi Portafolio. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="act.js"></script>
+</body>
+</html>
